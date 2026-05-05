@@ -10,7 +10,7 @@ public class Parcial {
         if (valor2 < 0) {
             throw new ExponenteNegativoException("Exponente  es negativo");
         }
-
+//g
         int resultado = 1;
 
         for (int i = 0; i < valor2; i++) {
